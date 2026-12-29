@@ -15,4 +15,3 @@ Working on the racing game and learning as I build.
 
 ## Contact
 - Email: nihal9895409549@gmail.com
-- Phone: +91 9895409549
